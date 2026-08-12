@@ -1,0 +1,6 @@
+{
+  "name": "Cinangka Game Show",
+  "description": "Aplikasi Game Show Interaktif HUT RI Ke-81 KP Cinangka Desa Wargaluyu - Mode Operator & Proyektor",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
